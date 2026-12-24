@@ -1,0 +1,9 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/emir/ayran_bardak"
+	"$surfaceprop" "plastic"
+	"$phong" "1"
+	"$phongboost" "0.25"
+	"$phongexponent" "14"
+	"$phongfresnelranges" "[0.2 0.5 1]"
+}
