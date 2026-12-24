@@ -1,0 +1,10 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/emir/boks_eldiven_mavi"
+	"$bumpmap" "models/emir/boks_eldiven_n"
+	"$surfaceprop" "rubber"
+	"$phong" "1"
+	"$phongboost" "0.5"
+	"$phongexponent" "9"
+	"$phongfresnelranges" "[0.25 0.6 1]"
+}

@@ -1,0 +1,12 @@
+// Kelepçe metali (2026-12-20). Emir: metalikliği ~3 katına çıkar -> yansıma 0,6'dan 1,8'e,
+// ana renk biraz koyulaştı ki yansıma baskın olsun (krom/çelik görünümü).
+"VertexLitGeneric"
+{
+	"$basetexture" "models/debug/debugwhite"
+	"$color2" "[0.42 0.43 0.46]"
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[1.8 1.8 1.9]"
+	"$envmapcontrast" "1"
+	"$envmapsaturation" "0.2"
+	"$surfaceprop" "metal"
+}

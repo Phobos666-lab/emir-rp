@@ -1,0 +1,10 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/emir/doner_et"
+	"$bumpmap" "models/emir/doner_et_n"
+	"$surfaceprop" "flesh"
+	"$phong" "1"
+	"$phongboost" "0.7"
+	"$phongexponent" "14"
+	"$phongfresnelranges" "[0.2 0.6 1]"
+}

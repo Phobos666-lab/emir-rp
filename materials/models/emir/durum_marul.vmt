@@ -1,0 +1,10 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/emir/durum_marul"
+	"$surfaceprop" "flesh"
+	"$phong" "1"
+	"$phongboost" "0.4"
+	"$phongexponent" "20"
+	"$phongfresnelranges" "[0.2 0.6 1]"
+	"$nocull" "1"
+}

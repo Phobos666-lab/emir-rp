@@ -1,0 +1,9 @@
+// Elektro tabanca elektrotları, mercek, ekran: parlak metal (2026-12-20)
+"VertexLitGeneric"
+{
+	"$basetexture" "models/debug/debugwhite"
+	"$color2" "[0.6 0.61 0.64]"
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[0.6 0.6 0.62]"
+	"$surfaceprop" "metal"
+}

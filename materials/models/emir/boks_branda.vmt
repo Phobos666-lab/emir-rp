@@ -1,0 +1,9 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/emir/boks_branda"
+	"$surfaceprop" "cloth"
+	"$detail" "models/emir/boks_dokuma"
+	"$detailscale" "36"
+	"$detailblendfactor" "0.7"
+	"$detailblendmode" "0"
+}

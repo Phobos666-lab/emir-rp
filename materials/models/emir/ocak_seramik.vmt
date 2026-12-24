@@ -1,0 +1,6 @@
+"UnlitGeneric"
+{
+	"$basetexture" "models/emir/ocak_seramik"
+	"$model" "1"
+	"$surfaceprop" "metal"
+}

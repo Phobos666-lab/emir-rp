@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/emir/durum_kagit"
+	"$surfaceprop" "paper"
+	"$nocull" "1"
+}
