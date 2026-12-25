@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/emir/disko_ayranmatik"
+	"$surfaceprop" "metal"
+	"$color2" "[0.55 0.55 0.6]"
+}

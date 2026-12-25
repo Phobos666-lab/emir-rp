@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/emir/disko_isikli"
+	"$surfaceprop" "glass"
+	"$color2" "[0.16 0.16 0.18]"
+}

@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/emir/disko_bar"
+	"$surfaceprop" "wood"
+	"$selfillum" "1"
+}

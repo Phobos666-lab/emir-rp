@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/emir/disko_ayranmatik"
+	"$surfaceprop" "metal"
+	"$selfillum" "1"
+	"$selfillumtint" "[0.6 0.6 0.6]"
+}

@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/emir/disko_sira"
+	"$surfaceprop" "carpet"
+	"$halflambert" "1"
+}

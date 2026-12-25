@@ -1,0 +1,8 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/emir/disko_ayna"
+	"$surfaceprop" "glass"
+	"$envmap" "models/emir/disko_yansima"
+	"$basealphaenvmapmask" "1"
+	"$envmaptint" "[1.50 0.16 0.12]"
+}

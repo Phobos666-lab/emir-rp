@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/emir/disko_neon"
+	"$surfaceprop" "glass"
+	"$selfillum" "1"
+}

@@ -1,0 +1,6 @@
+"UnlitGeneric"
+{
+	"$basetexture" "models/emir/disko_hale"
+	"$additive" "1"
+	"$translucent" "1"
+}

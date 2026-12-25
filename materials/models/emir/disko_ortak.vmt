@@ -1,0 +1,9 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/emir/disko_ortak"
+	"$surfaceprop" "metal"
+	"$phong" "1"
+	"$phongboost" "1.2"
+	"$phongexponent" "24"
+	"$phongfresnelranges" "[0.3 0.6 1]"
+}
