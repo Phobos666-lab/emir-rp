@@ -1,0 +1,9 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/emir/domates"
+	"$surfaceprop" "watermelon"
+	"$phong" "1"
+	"$phongboost" "0.9"
+	"$phongexponent" "28"
+	"$phongfresnelranges" "[0.25 0.6 1]"
+}
