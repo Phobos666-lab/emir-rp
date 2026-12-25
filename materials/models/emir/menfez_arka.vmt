@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/emir/menfez_arka"
+	"$surfaceprop" "metal"
+}

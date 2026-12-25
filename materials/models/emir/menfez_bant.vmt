@@ -1,0 +1,9 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/emir/menfez_bant"
+	"$surfaceprop" "paper"
+	"$phong" "1"
+	"$phongboost" "0.7"
+	"$phongexponent" "12"
+	"$phongfresnelranges" "[0.2 0.5 1]"
+}

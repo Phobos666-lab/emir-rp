@@ -1,0 +1,9 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/emir/menfez_vida_pas"
+	"$surfaceprop" "metal"
+	"$phong" "1"
+	"$phongboost" "0.5"
+	"$phongexponent" "8"
+	"$phongfresnelranges" "[0.1 0.4 1]"
+}
