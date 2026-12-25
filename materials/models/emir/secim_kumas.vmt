@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/emir/secim_kumas"
+	"$surfaceprop" "carpet"
+}

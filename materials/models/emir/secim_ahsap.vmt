@@ -1,0 +1,9 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/emir/secim_ahsap"
+	"$surfaceprop" "wood"
+	"$phong" "1"
+	"$phongboost" "0.5"
+	"$phongexponent" "18"
+	"$phongfresnelranges" "[0.15 0.5 1]"
+}
