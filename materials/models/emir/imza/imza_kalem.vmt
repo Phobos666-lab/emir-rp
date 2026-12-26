@@ -1,0 +1,10 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/emir/imza/imza_kalem"
+	"$surfaceprop" "plastic"
+	"$phong" "1"
+	"$phongboost" "1.3"
+	"$phongexponent" "26"
+	"$phongfresnelranges" "[0.25 0.5 1]"
+	"$basemapalphaphongmask" "1"
+}
