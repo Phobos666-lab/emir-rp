@@ -1,0 +1,8 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/emir/telefon_el/telefon_ekran"
+	"$surfaceprop" "glass"
+	"$color2" "[0.02 0.02 0.022]"
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[0.10 0.10 0.11]"
+}

@@ -1,0 +1,10 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/emir/telefon_el/telefon_parca"
+	"$surfaceprop" "glass"
+	"$phong" "1"
+	"$phongboost" "2.2"
+	"$phongexponent" "30"
+	"$phongfresnelranges" "[0.3 0.6 1]"
+	"$basemapalphaphongmask" "1"
+}

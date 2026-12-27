@@ -1,0 +1,11 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/emir/telefon_el/telefon_govde"
+	"$surfaceprop" "plastic"
+	"$color2" "[0.149 0.157 0.180]"
+	"$blendtintbybasealpha" "1"
+	"$phong" "1"
+	"$phongboost" "0.9"
+	"$phongexponent" "18"
+	"$phongfresnelranges" "[0.3 0.6 1]"
+}
